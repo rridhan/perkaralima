@@ -1,14 +1,25 @@
 const mobileNav = window.matchMedia('(width < 640px)');
 
-document.querySelectorAll('[data-action="toggle-menu"]').forEach((btn) => {
-  btn.addEventListener('click', () => {
+const navToggle = document.querySelector('[data-action="toggle-nav"]');
+const navMenu = navToggle ? document.getElementById(navToggle.getAttribute('aria-controls')) : null;
+
+const setNavMenu = (visible) => {
+  navMenu.dataset.visible = String(visible);
+  navToggle.setAttribute('aria-expanded', String(visible));
+};
+
+if (navToggle && navMenu) {
+  navToggle.addEventListener('click', () => {
     if (!mobileNav.matches) return;
-    const target = document.getElementById(btn.dataset.target);
-    const expanded = btn.getAttribute('aria-expanded') === 'true';
-    btn.setAttribute('aria-expanded', String(!expanded));
-    target.toggleAttribute('hidden');
+    setNavMenu(navMenu.dataset.visible !== 'true');
   });
-});
+
+  navMenu.addEventListener('click', (event) => {
+    if (event.target.closest('a')) {
+      setNavMenu(false);
+    }
+  });
+}
 
 const year = document.getElementById('year');
 if (year) {
