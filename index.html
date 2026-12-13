@@ -3,10 +3,98 @@
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Portfolio</title>
+    <title>Portfolio — Your Name</title>
     <link rel="stylesheet" href="assets/css/style.css">
     <script src="assets/js/main.js" defer></script>
   </head>
   <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header class="site-header">
+      <nav class="nav" aria-label="Primary">
+        <a class="nav__brand" href="#main">your.name</a>
+        <button
+          class="nav__toggle"
+          type="button"
+          data-action="toggle-menu"
+          data-target="nav-menu"
+          aria-expanded="false"
+          aria-controls="nav-menu"
+        >
+          Menu
+        </button>
+        <ul class="nav__menu" id="nav-menu">
+          <li><a href="#about">About</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main id="main">
+      <section class="hero" aria-labelledby="hero-title">
+        <p class="hero__label">Portfolio</p>
+        <h1 class="hero__title" id="hero-title">Your Name</h1>
+        <p class="hero__tagline">
+          One line about who you are and what you build.
+        </p>
+        <div class="hero__actions">
+          <a class="btn btn--primary" href="#projects">View work</a>
+          <a class="btn" href="#contact">Get in touch</a>
+        </div>
+      </section>
+
+      <section class="about" id="about" aria-labelledby="about-title">
+        <h2 class="section__title" id="about-title">About</h2>
+        <p class="about__text">
+          A short paragraph introducing yourself: what you do, the kind of
+          problems you enjoy, and the tools you reach for. Replace this with
+          your own story.
+        </p>
+      </section>
+
+      <section class="projects" id="projects" aria-labelledby="projects-title">
+        <h2 class="section__title" id="projects-title">Projects</h2>
+        <ul class="projects__grid">
+          <li class="project-card">
+            <h3 class="project-card__title">Project One</h3>
+            <p class="project-card__desc">
+              One or two sentences about what this project does and your role
+              in it.
+            </p>
+            <p class="project-card__meta">html · css · js</p>
+          </li>
+          <li class="project-card">
+            <h3 class="project-card__title">Project Two</h3>
+            <p class="project-card__desc">
+              One or two sentences about what this project does and your role
+              in it.
+            </p>
+            <p class="project-card__meta">typescript · react</p>
+          </li>
+          <li class="project-card">
+            <h3 class="project-card__title">Project Three</h3>
+            <p class="project-card__desc">
+              One or two sentences about what this project does and your role
+              in it.
+            </p>
+            <p class="project-card__meta">python · api</p>
+          </li>
+        </ul>
+      </section>
+
+      <section class="contact" id="contact" aria-labelledby="contact-title">
+        <h2 class="section__title" id="contact-title">Contact</h2>
+        <p class="contact__text">
+          The fastest way to reach me is by email. I am open to freelance
+          work, collaborations, and interesting conversations.
+        </p>
+        <a class="contact__link" href="mailto:hello@example.com">hello@example.com</a>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p class="site-footer__text">&copy; <span id="year">2025</span> Your Name</p>
+    </footer>
   </body>
 </html>
