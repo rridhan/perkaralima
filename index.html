@@ -1,0 +1,538 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#0a0a0a">
+    <title>Jane Developer | Developer Portfolio</title>
+    <meta
+      name="description"
+      content="Full-stack developer building fast, accessible web experiences with clean code and modern tools. Browse selected projects in React, Node.js, and more."
+    >
+    <meta name="robots" content="index, follow">
+    <link rel="canonical" href="https://portfolio-site-3370d0.netlify.app/">
+    <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://portfolio-site-3370d0.netlify.app/">
+    <meta property="og:title" content="Jane Developer | Developer Portfolio">
+    <meta
+      property="og:description"
+      content="Full-stack developer building fast, accessible web experiences with clean code and modern tools. Browse selected projects in React, Node.js, and more."
+    >
+    <meta property="og:image" content="https://portfolio-site-3370d0.netlify.app/assets/img/og-image.png">
+    <meta property="og:site_name" content="Jane Developer — Portfolio">
+
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Jane Developer | Developer Portfolio">
+    <meta
+      name="twitter:description"
+      content="Full-stack developer building fast, accessible web experiences with clean code and modern tools. Browse selected projects in React, Node.js, and more."
+    >
+    <meta name="twitter:image" content="https://portfolio-site-3370d0.netlify.app/assets/img/og-image.png">
+
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Jane Developer",
+        "jobTitle": "Full-Stack Developer",
+        "url": "https://portfolio-site-3370d0.netlify.app/",
+        "sameAs": [
+          "https://github.com/your-username",
+          "https://www.linkedin.com/in/your-username",
+          "https://twitter.com/your-username"
+        ],
+        "description": "Full-stack developer building fast, accessible web experiences with clean code and modern tools."
+      }
+    </script>
+    <link rel="stylesheet" href="assets/css/style.min.css">
+    <script>
+      document.documentElement.classList.add('js');
+      (function () {
+        var saved = localStorage.getItem('theme');
+        if (saved) {
+          document.documentElement.dataset.theme = saved;
+        } else if (window.matchMedia('(prefers-color-scheme: light)').matches) {
+          document.documentElement.dataset.theme = 'light';
+        }
+      })();
+    </script>
+    <script src="assets/js/main.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">Skip to content</a>
+
+    <header class="site-header" id="top">
+      <nav class="nav" aria-label="Main navigation">
+        <a class="nav__logo" href="#main-content">your.name</a>
+        <button
+          class="nav__toggle"
+          type="button"
+          aria-label="Toggle navigation menu"
+          aria-expanded="false"
+          aria-controls="nav-menu"
+          data-action="toggle-nav"
+        >
+          <svg
+            class="nav__toggle-icon"
+            width="24"
+            height="24"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            aria-hidden="true"
+          >
+            <path d="M4 7h16M4 12h16M4 17h16" />
+          </svg>
+        </button>
+        <ul class="nav__menu" id="nav-menu" data-visible="false">
+          <li><a class="nav__link" href="#work">Work</a></li>
+          <li><a class="nav__link" href="#about">About</a></li>
+          <li><a class="nav__link" href="#contact">Contact</a></li>
+        </ul>
+        <button
+          class="theme-toggle"
+          type="button"
+          data-action="toggle-theme"
+          aria-label="Switch to light theme"
+        >
+          <svg
+            class="theme-toggle__sun"
+            width="20"
+            height="20"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            aria-hidden="true"
+          >
+            <circle cx="12" cy="12" r="4" />
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41" />
+          </svg>
+          <svg
+            class="theme-toggle__moon"
+            width="20"
+            height="20"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            aria-hidden="true"
+          >
+            <path d="M21 12.79A9 9 0 1111.21 3 7 7 0 0021 12.79z" />
+          </svg>
+        </button>
+      </nav>
+    </header>
+
+    <main id="main-content">
+      <section class="hero">
+        <h1 class="hero__name">Jane Developer</h1>
+        <p class="hero__role">Full-Stack Developer</p>
+        <p class="hero__tagline">
+          I build fast, accessible web experiences with clean code and modern
+          tools.
+        </p>
+        <div class="hero__actions">
+          <a class="btn btn--primary" href="#work">View My Work</a>
+          <a class="btn btn--ghost" href="#contact">Get in Touch</a>
+        </div>
+      </section>
+
+      <section class="work" id="work" aria-labelledby="work-heading" data-reveal>
+        <h2 class="section__title" id="work-heading">Selected Work</h2>
+        <div class="work__grid">
+          <article class="project-card" data-reveal>
+            <img
+              class="project-card__image"
+              src="assets/img/project-1.svg"
+              alt="Dashboard Redesign analytics interface with charts and KPI panels"
+              width="800"
+              height="600"
+              loading="lazy"
+              decoding="async"
+            >
+            <div class="project-card__body">
+              <h3 class="project-card__title">Dashboard Redesign</h3>
+              <p class="project-card__desc">
+                Rebuilt a slow analytics dashboard into a fast, modular
+                interface with realtime charts.
+              </p>
+              <ul class="project-card__tags" aria-label="Technologies used">
+                <li class="project-card__tag">React</li>
+                <li class="project-card__tag">TypeScript</li>
+                <li class="project-card__tag">D3</li>
+              </ul>
+              <a
+                class="project-card__link"
+                href="https://example.com/dashboard-redesign"
+                target="_blank"
+                rel="noopener noreferrer"
+              >View Project&nbsp;↗</a>
+            </div>
+          </article>
+
+          <article class="project-card" data-reveal>
+            <img
+              class="project-card__image"
+              src="assets/img/project-2.svg"
+              alt="E-commerce Platform storefront with product grid and checkout flow"
+              width="800"
+              height="600"
+              loading="lazy"
+              decoding="async"
+            >
+            <div class="project-card__body">
+              <h3 class="project-card__title">E-commerce Platform</h3>
+              <p class="project-card__desc">
+                Built a full storefront with cart, payments, and an admin
+                order pipeline.
+              </p>
+              <ul class="project-card__tags" aria-label="Technologies used">
+                <li class="project-card__tag">Next.js</li>
+                <li class="project-card__tag">Stripe</li>
+                <li class="project-card__tag">PostgreSQL</li>
+              </ul>
+              <a
+                class="project-card__link"
+                href="https://example.com/e-commerce-platform"
+                target="_blank"
+                rel="noopener noreferrer"
+              >View Project&nbsp;↗</a>
+            </div>
+          </article>
+
+          <article class="project-card" data-reveal>
+            <img
+              class="project-card__image"
+              src="assets/img/project-3.svg"
+              alt="Weather App forecast screen with hourly and weekly views"
+              width="800"
+              height="600"
+              loading="lazy"
+              decoding="async"
+            >
+            <div class="project-card__body">
+              <h3 class="project-card__title">Weather App</h3>
+              <p class="project-card__desc">
+                Designed an installable forecast app with offline support and
+                location search.
+              </p>
+              <ul class="project-card__tags" aria-label="Technologies used">
+                <li class="project-card__tag">Vue</li>
+                <li class="project-card__tag">PWA</li>
+                <li class="project-card__tag">OpenWeather API</li>
+              </ul>
+              <a
+                class="project-card__link"
+                href="https://example.com/weather-app"
+                target="_blank"
+                rel="noopener noreferrer"
+              >View Project&nbsp;↗</a>
+            </div>
+          </article>
+
+          <article class="project-card" data-reveal>
+            <img
+              class="project-card__image"
+              src="assets/img/project-4.svg"
+              alt="Task Manager board with drag-and-drop task columns"
+              width="800"
+              height="600"
+              loading="lazy"
+              decoding="async"
+            >
+            <div class="project-card__body">
+              <h3 class="project-card__title">Task Manager</h3>
+              <p class="project-card__desc">
+                Created a collaborative task board with drag-and-drop and
+                live updates.
+              </p>
+              <ul class="project-card__tags" aria-label="Technologies used">
+                <li class="project-card__tag">React</li>
+                <li class="project-card__tag">Node.js</li>
+                <li class="project-card__tag">MongoDB</li>
+              </ul>
+              <a
+                class="project-card__link"
+                href="https://example.com/task-manager"
+                target="_blank"
+                rel="noopener noreferrer"
+              >View Project&nbsp;↗</a>
+            </div>
+          </article>
+
+          <article class="project-card" data-reveal>
+            <img
+              class="project-card__image"
+              src="assets/img/project-5.svg"
+              alt="Blog Engine writing interface with markdown preview"
+              width="800"
+              height="600"
+              loading="lazy"
+              decoding="async"
+            >
+            <div class="project-card__body">
+              <h3 class="project-card__title">Blog Engine</h3>
+              <p class="project-card__desc">
+                Developed a markdown-first publishing engine with syntax
+                highlighting and RSS.
+              </p>
+              <ul class="project-card__tags" aria-label="Technologies used">
+                <li class="project-card__tag">Astro</li>
+                <li class="project-card__tag">Markdown</li>
+                <li class="project-card__tag">Node.js</li>
+              </ul>
+              <a
+                class="project-card__link"
+                href="https://example.com/blog-engine"
+                target="_blank"
+                rel="noopener noreferrer"
+              >View Project&nbsp;↗</a>
+            </div>
+          </article>
+
+          <article class="project-card" data-reveal>
+            <img
+              class="project-card__image"
+              src="assets/img/project-6.svg"
+              alt="API Gateway service diagram with routed endpoints"
+              width="800"
+              height="600"
+              loading="lazy"
+              decoding="async"
+            >
+            <div class="project-card__body">
+              <h3 class="project-card__title">API Gateway</h3>
+              <p class="project-card__desc">
+                Implemented a rate-limiting API gateway with caching and
+                request routing.
+              </p>
+              <ul class="project-card__tags" aria-label="Technologies used">
+                <li class="project-card__tag">Go</li>
+                <li class="project-card__tag">Redis</li>
+                <li class="project-card__tag">Docker</li>
+              </ul>
+              <a
+                class="project-card__link"
+                href="https://example.com/api-gateway"
+                target="_blank"
+                rel="noopener noreferrer"
+              >View Project&nbsp;↗</a>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="about" id="about" aria-labelledby="about-heading" data-reveal>
+        <h2 class="section__title" id="about-heading">About Me</h2>
+        <div class="about__grid">
+          <figure class="about__figure">
+            <img
+              class="about__photo"
+              src="assets/img/profile.svg"
+              alt="Portrait of Jane Developer"
+              width="400"
+              height="400"
+              loading="lazy"
+              decoding="async"
+            >
+            <figcaption class="about__caption">Jane Developer</figcaption>
+          </figure>
+          <div class="about__content">
+            <p class="about__text">
+              I'm a full-stack developer who treats performance and
+              accessibility as features, not afterthoughts. I care about
+              shipping interfaces that load fast, work for everyone, and stay
+              maintainable long after launch.
+            </p>
+            <p class="about__text">
+              My approach starts with clean architecture: small, focused
+              modules, clear boundaries, and styles built on a token-driven
+              design system. That foundation makes it easy to iterate quickly
+              without accruing debt.
+            </p>
+            <dl class="about__skills">
+              <div class="about__skill-group">
+                <dt class="about__skill-category">Frontend</dt>
+                <dd class="about__skill-item">
+                  <ul class="about__skill-tags">
+                    <li class="about__skill-tag">HTML</li>
+                    <li class="about__skill-tag">CSS</li>
+                    <li class="about__skill-tag">JavaScript</li>
+                    <li class="about__skill-tag">React</li>
+                    <li class="about__skill-tag">TypeScript</li>
+                  </ul>
+                </dd>
+              </div>
+              <div class="about__skill-group">
+                <dt class="about__skill-category">Backend</dt>
+                <dd class="about__skill-item">
+                  <ul class="about__skill-tags">
+                    <li class="about__skill-tag">Node.js</li>
+                    <li class="about__skill-tag">Python</li>
+                    <li class="about__skill-tag">PostgreSQL</li>
+                    <li class="about__skill-tag">REST APIs</li>
+                  </ul>
+                </dd>
+              </div>
+              <div class="about__skill-group">
+                <dt class="about__skill-category">Tools</dt>
+                <dd class="about__skill-item">
+                  <ul class="about__skill-tags">
+                    <li class="about__skill-tag">Git</li>
+                    <li class="about__skill-tag">Docker</li>
+                    <li class="about__skill-tag">Figma</li>
+                    <li class="about__skill-tag">VS Code</li>
+                  </ul>
+                </dd>
+              </div>
+            </dl>
+            <a class="btn btn--ghost" href="assets/resume.pdf" download>Download Resume</a>
+          </div>
+        </div>
+      </section>
+
+      <section class="contact" id="contact" aria-labelledby="contact-heading" data-reveal>
+        <h2 class="section__title" id="contact-heading">Get in Touch</h2>
+        <div class="contact__grid">
+          <form class="contact-form" id="contact-form" novalidate>
+            <div class="contact-form__group">
+              <label class="contact-form__label" for="contact-name">Name</label>
+              <input
+                class="contact-form__input"
+                id="contact-name"
+                name="name"
+                type="text"
+                required
+                autocomplete="name"
+                aria-describedby="contact-name-hint contact-name-error"
+              >
+              <p class="contact-form__hint" id="contact-name-hint">
+                Your name as you'd like to be addressed
+              </p>
+              <p class="contact-form__error" id="contact-name-error" hidden></p>
+            </div>
+
+            <div class="contact-form__group">
+              <label class="contact-form__label" for="contact-email">Email</label>
+              <input
+                class="contact-form__input"
+                id="contact-email"
+                name="email"
+                type="email"
+                required
+                autocomplete="email"
+                spellcheck="false"
+                aria-describedby="contact-email-hint contact-email-error"
+              >
+              <p class="contact-form__hint" id="contact-email-hint">
+                We'll reply to this address
+              </p>
+              <p class="contact-form__error" id="contact-email-error" hidden></p>
+            </div>
+
+            <div class="contact-form__group">
+              <label class="contact-form__label" for="contact-message">Message</label>
+              <textarea
+                class="contact-form__input contact-form__input--textarea"
+                id="contact-message"
+                name="message"
+                rows="6"
+                required
+                aria-describedby="contact-message-hint contact-message-error"
+              ></textarea>
+              <p class="contact-form__hint" id="contact-message-hint">
+                Tell me about your project
+              </p>
+              <p class="contact-form__error" id="contact-message-error" hidden></p>
+            </div>
+
+            <button class="btn btn--primary" type="submit">Send Message</button>
+            <p class="contact-form__status" aria-live="polite"></p>
+            <p class="contact-form__fallback">
+              Prefer email?
+              <a href="mailto:hello@example.com">hello@example.com</a>
+            </p>
+          </form>
+
+          <ul class="contact-links" aria-label="Other ways to reach me">
+            <li>
+              <a class="contact-links__item" href="mailto:hello@example.com">Email&nbsp;↗</a>
+            </li>
+            <li>
+              <a
+                class="contact-links__item"
+                href="https://github.com/your-username"
+                target="_blank"
+                rel="noopener noreferrer"
+              >GitHub&nbsp;↗</a>
+            </li>
+            <li>
+              <a
+                class="contact-links__item"
+                href="https://www.linkedin.com/in/your-username"
+                target="_blank"
+                rel="noopener noreferrer"
+              >LinkedIn&nbsp;↗</a>
+            </li>
+            <li>
+              <a
+                class="contact-links__item"
+                href="https://twitter.com/your-username"
+                target="_blank"
+                rel="noopener noreferrer"
+              >Twitter&nbsp;↗</a>
+            </li>
+          </ul>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="site-footer__inner">
+        <p class="site-footer__copyright">
+          &copy; <span id="year">2025</span> Your Name
+        </p>
+        <ul class="site-footer__social">
+          <li>
+            <a
+              class="site-footer__icon"
+              href="https://github.com/your-username"
+              aria-label="GitHub"
+            >
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12" />
+              </svg>
+            </a>
+          </li>
+          <li>
+            <a
+              class="site-footer__icon"
+              href="https://www.linkedin.com/in/your-username"
+              aria-label="LinkedIn"
+            >
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.225 0z" />
+              </svg>
+            </a>
+          </li>
+          <li>
+            <a
+              class="site-footer__icon"
+              href="https://twitter.com/your-username"
+              aria-label="Twitter"
+            >
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M23.953 4.57a10 10 0 01-2.825.775 4.958 4.958 0 002.163-2.723c-.951.555-2.005.959-3.127 1.184a4.92 4.92 0 00-8.384 4.482C7.69 8.095 4.067 6.13 1.64 3.162a4.822 4.822 0 00-.666 2.475c0 1.71.87 3.213 2.188 4.096a4.904 4.904 0 01-2.228-.616v.06a4.923 4.923 0 003.946 4.827 4.996 4.996 0 01-2.212.085 4.936 4.936 0 004.604 3.417 9.867 9.867 0 01-6.102 2.105c-.39 0-.779-.023-1.17-.067a13.995 13.995 0 007.557 2.209c9.053 0 13.998-7.496 13.998-13.985 0-.21 0-.42-.015-.63A9.935 9.935 0 0024 4.59z" />
+              </svg>
+            </a>
+          </li>
+        </ul>
+        <a class="site-footer__top" href="#top">Back to top ↑</a>
+      </div>
+    </footer>
+  </body>
+</html>
