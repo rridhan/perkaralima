@@ -6,6 +6,17 @@
     <meta name="theme-color" content="#0a0a0a">
     <title>Portfolio — Jane Developer</title>
     <link rel="stylesheet" href="assets/css/style.css">
+    <script>
+      document.documentElement.classList.add('js');
+      (function () {
+        var saved = localStorage.getItem('theme');
+        if (saved) {
+          document.documentElement.dataset.theme = saved;
+        } else if (window.matchMedia('(prefers-color-scheme: light)').matches) {
+          document.documentElement.dataset.theme = 'light';
+        }
+      })();
+    </script>
     <script src="assets/js/main.js" defer></script>
   </head>
   <body>
@@ -40,6 +51,38 @@
           <li><a class="nav__link" href="#about">About</a></li>
           <li><a class="nav__link" href="#contact">Contact</a></li>
         </ul>
+        <button
+          class="theme-toggle"
+          type="button"
+          data-action="toggle-theme"
+          aria-label="Switch to light theme"
+        >
+          <svg
+            class="theme-toggle__sun"
+            width="20"
+            height="20"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            aria-hidden="true"
+          >
+            <circle cx="12" cy="12" r="4" />
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41" />
+          </svg>
+          <svg
+            class="theme-toggle__moon"
+            width="20"
+            height="20"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            aria-hidden="true"
+          >
+            <path d="M21 12.79A9 9 0 1111.21 3 7 7 0 0021 12.79z" />
+          </svg>
+        </button>
       </nav>
     </header>
 
@@ -57,10 +100,10 @@
         </div>
       </section>
 
-      <section class="work" id="work" aria-labelledby="work-heading">
+      <section class="work" id="work" aria-labelledby="work-heading" data-reveal>
         <h2 class="section__title" id="work-heading">Selected Work</h2>
         <div class="work__grid">
-          <article class="project-card">
+          <article class="project-card" data-reveal>
             <img
               class="project-card__image"
               src="assets/img/project-1.svg"
@@ -90,7 +133,7 @@
             </div>
           </article>
 
-          <article class="project-card">
+          <article class="project-card" data-reveal>
             <img
               class="project-card__image"
               src="assets/img/project-2.svg"
@@ -120,7 +163,7 @@
             </div>
           </article>
 
-          <article class="project-card">
+          <article class="project-card" data-reveal>
             <img
               class="project-card__image"
               src="assets/img/project-3.svg"
@@ -150,7 +193,7 @@
             </div>
           </article>
 
-          <article class="project-card">
+          <article class="project-card" data-reveal>
             <img
               class="project-card__image"
               src="assets/img/project-4.svg"
@@ -180,7 +223,7 @@
             </div>
           </article>
 
-          <article class="project-card">
+          <article class="project-card" data-reveal>
             <img
               class="project-card__image"
               src="assets/img/project-5.svg"
@@ -210,7 +253,7 @@
             </div>
           </article>
 
-          <article class="project-card">
+          <article class="project-card" data-reveal>
             <img
               class="project-card__image"
               src="assets/img/project-6.svg"
@@ -242,7 +285,7 @@
         </div>
       </section>
 
-      <section class="about" id="about" aria-labelledby="about-heading">
+      <section class="about" id="about" aria-labelledby="about-heading" data-reveal>
         <h2 class="section__title" id="about-heading">About Me</h2>
         <div class="about__grid">
           <figure class="about__figure">
@@ -311,7 +354,7 @@
         </div>
       </section>
 
-      <section class="contact" id="contact" aria-labelledby="contact-heading">
+      <section class="contact" id="contact" aria-labelledby="contact-heading" data-reveal>
         <h2 class="section__title" id="contact-heading">Get in Touch</h2>
         <div class="contact__grid">
           <form class="contact-form" id="contact-form" novalidate>
