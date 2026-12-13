@@ -43,7 +43,7 @@ python3 -m http.server 8000
    `netlify.toml` supplies security headers, one-year immutable caching for
    `assets/*`, and the custom 404 page.
 4. After the first deploy, update the canonical/OG URLs in `index.html`
-   (currently `https://perkaralima.netlify.app/`) to your real domain.
+   (currently `https://portfolio-site-3370d0.netlify.app/`) to your real domain.
 
 ## Customizing
 
